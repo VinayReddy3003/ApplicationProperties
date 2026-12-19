@@ -6,7 +6,7 @@ management:
 
 
 server:
-  port: 8089
+  port: 7087
 
 spring:
    boot:
